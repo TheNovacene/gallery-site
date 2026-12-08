@@ -101,6 +101,6 @@ byId('feature').setAttribute('aria-label', `View ${featured.title}`);
 byId('feature').addEventListener('click', () => openWork(featured, works, byId('feature')));
 reset();
 
-const editionIds = ['w001', 'w104', 'w263', 'w050', 'w299'];
+const editionIds = ['w018', 'w011', 'w020', 'w041', 'w059', 'w081', 'w107'];
 const edition = editionIds.map(id => works.find(work => work.id === id));
 byId('edition-grid').append(...edition.map(work => artworkButton(work, () => edition)));
