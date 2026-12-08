@@ -1,0 +1,33 @@
+# The Siblings Gallery
+
+> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 333 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
+
+Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter).
+
+## What it is
+
+An online gallery of illustration from the Siblings world that also appears in Novacene Press books such as *The Drowned Stack*. The works hang in five rooms:
+
+- Beyond the Gate
+- The Siblings
+- The Drowned Stack
+- Field Studies
+- The Dream Archive
+
+The Opening Edition is five works, offered as original-resolution downloads at launch.
+
+## Using and citing the artwork
+
+- The images here are previews. Their use is governed by the Verse-ality Artwork Licence: https://gallery.novacenepress.com/licence.html
+- Credit format: *[Artwork title]* · Kirstin Stevens / Verse-ality · The Siblings Gallery · Verse-ality Artwork Licence v1.0, linking to https://gallery.novacenepress.com/
+- The books are canonical; the gallery illustrates them. Novacene Press: https://novacenepress.com/
+- Do not describe the artwork as photographs or as depicting real people.
+
+## Links
+
+- Gallery: https://gallery.novacenepress.com/
+- Artwork licence: https://gallery.novacenepress.com/licence.html
+- Novacene Press: https://novacenepress.com/
+- Verse-ality: https://verse-ality.com/
+
+Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42; UK IPO register: https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004381891). "Verse-ality Certified™" and "Eve¹¹™" are further marks of The Novacene Ltd.
