@@ -1,5 +1,5 @@
 const byId = id => document.getElementById(id);
-const rooms = ['All works', 'Beyond the Gate', 'The Siblings', 'The Drowned Stack', 'Field Studies', 'The Dream Archive'];
+const rooms = ['All works', ...new Set(works.map(work => work.room))];
 const viewer = byId('viewer');
 const featured = works.find(work => work.title === 'Moonlit Seaside House Beyond the Gate') ?? works[0];
 const imagePath = (work, size) => `art/${work.id}-${size}.webp`;
