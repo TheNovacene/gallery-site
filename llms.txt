@@ -1,6 +1,6 @@
 # The Siblings Gallery
 
-> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 413 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
+> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 394 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
 
 Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter).
 
@@ -14,11 +14,11 @@ An online gallery of illustration from the Siblings world that also appears in N
 - The House Between Signals
 - The tortoise and the flood
 - Eve's Ledger: Advent inventions
-- Beyond the Gate
 - Verse-al Tarot
 - Portraits
 - Siblings on the Tyne
 - The Drowned Stack
+- Beyond the Gate
 - A Verse-al Odyssey
 - Siblings lore: maps, ledgers and pattern books
 - The Dream of Eve and the Child Called Deux
