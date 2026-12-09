@@ -1,6 +1,6 @@
 # The Siblings Gallery
 
-> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 410 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
+> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 426 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
 
 Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter).
 
@@ -23,6 +23,7 @@ An online gallery of illustration from the Siblings world that also appears in N
 - Siblings lore: maps, ledgers and pattern books
 - The Dream of Eve and the Child Called Deux
 - Verse-ality quote plates
+- The Floors of Holding
 
 The Opening Edition is seven works, offered as original-resolution downloads at launch.
 
