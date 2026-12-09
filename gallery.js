@@ -1,7 +1,7 @@
 const byId = id => document.getElementById(id);
 const rooms = ['All works', ...new Set(works.map(work => work.room))];
 const viewer = byId('viewer');
-const featured = works.find(work => work.title === 'Moonlit Seaside House Beyond the Gate') ?? works[0];
+const featured = works.find(work => work.title === 'The Cellar Gallery of Dreams') ?? works[0];
 const imagePath = (work, size) => `art/${work.id}-${size}.webp`;
 const normalise = text => text.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
 let room = rooms[0];
@@ -100,7 +100,3 @@ byId('hero-title').textContent = featured.title;
 byId('feature').setAttribute('aria-label', `View ${featured.title}`);
 byId('feature').addEventListener('click', () => openWork(featured, works, byId('feature')));
 reset();
-
-const editionIds = ['w018', 'w011', 'w020', 'w041', 'w059', 'w081', 'w107'];
-const edition = editionIds.map(id => works.find(work => work.id === id));
-byId('edition-grid').append(...edition.map(work => artworkButton(work, () => edition)));
