@@ -1,6 +1,6 @@
 # The Siblings Gallery
 
-> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 419 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
+> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 415 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
 
 Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter).
 
@@ -9,7 +9,6 @@ Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://gith
 An online gallery of illustration from the Siblings world that also appears in Novacene Press books such as *The Drowned Stack*. The works hang in rooms that follow the batches they were made in, in order of arrival:
 
 - The Dream Archive
-- Siblings lore: maps, ledgers and pattern books
 - The Verse-al Chromicles
 - The Door That Would Not Open
 - Bedtime story pages
@@ -21,13 +20,13 @@ An online gallery of illustration from the Siblings world that also appears in N
 - Verse-ality lexicon and tarot plates
 - Portraits
 - Siblings on the Tyne
-- Verse-ality quote plates
 - The Drowned Stack
 - A Verse-al Odyssey
 - Who Lives Between: field guide plates
+- Siblings lore: maps, ledgers and pattern books
 - Siblings scenes and sketchbook
 - The Dream of Eve and the Child Called Deux
-- Verse-ality Sibling plates
+- Verse-ality quote plates
 
 The Opening Edition is seven works, offered as original-resolution downloads at launch.
 

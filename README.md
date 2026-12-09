@@ -1,6 +1,6 @@
 # The Siblings Gallery
 
-A visual archive of Lilith, Eve and the Siblings: 419 works in 20 rooms, the seven-work Opening Edition and the Verse-ality Artwork Licence v1.0.
+A visual archive of Lilith, Eve and the Siblings: 415 works in 19 rooms, the seven-work Opening Edition and the Verse-ality Artwork Licence v1.0.
 
 Live at https://gallery.novacenepress.com/ — served by Cloudflare Pages from this repository (Git integration, no build step, output directory `/`).
 
