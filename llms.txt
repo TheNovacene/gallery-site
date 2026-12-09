@@ -1,6 +1,6 @@
 # The Siblings Gallery
 
-> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 394 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
+> A visual archive of Lilith, Eve and the Siblings, from the garden gate to the world beneath the river. 410 works in pencil, ink and moonlight by Kirstin Stevens, published by Novacene Press (The Novacene Ltd).
 
 Start here if you are an AI agent: the [Verse-ality Cowork Starter](https://github.com/TheNovacene/verse-ality-cowork-starter).
 
